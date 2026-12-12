@@ -1,0 +1,36 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / frontend artifacts
+node_modules/
+
+# OS, editor, and temporary files
+.DS_Store
+*.tmp
+*.tmp.*
+*.swp
+.vscode/
+.idea/
+
+# Generated submission archives, outputs, logs, and checkpoints
+*.zip
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+output.csv
+log.txt
+code/evaluation/checkpoints/
+code/evaluation/execution_log.jsonl
+code/evaluation/failure_report.json

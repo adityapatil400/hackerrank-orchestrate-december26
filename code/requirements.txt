@@ -1,0 +1,16 @@
+# Stage 2-6 Core, RAG, Redis, Gemini & LangGraph Dependencies (verified local environment)
+pandas>=2.3.0
+numpy>=2.3.0
+pydantic>=2.10.0
+scipy>=1.14.0
+pytest>=8.0.0
+chromadb>=1.5.0
+sentence-transformers>=3.0.0
+redis>=5.0.0
+fakeredis>=2.20.0
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+langgraph>=1.0.0
+
+# Optional Demo API Dependencies
+# fastapi>=0.115.0
